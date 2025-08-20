@@ -1,0 +1,8 @@
+{
+  "frontend/**/*.{ts,tsx,js,jsx}": [
+    "pnpm --filter frontend eslint --fix"
+  ],
+  "backend/**/*.{ts,js}": [
+    "pnpm --filter backend eslint --fix"
+  ]
+}
